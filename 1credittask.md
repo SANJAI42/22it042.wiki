@@ -49,6 +49,10 @@ GIT BRANCH RENAME
 FINAL BRANCH NAME
 ![image](https://github.com/user-attachments/assets/8d86b045-962f-46be-8fac-acf047e4ac80)
 
+GIT PUSH
+![image](https://github.com/user-attachments/assets/12b125fa-ca8a-429c-b4f2-01cd05b37bc6)
+
+
 
 
 
