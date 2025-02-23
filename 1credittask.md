@@ -8,6 +8,17 @@ Version control:
 Modified
 Stage
 Commit:git add,git commit,git push
+GIT INIT
+![image](https://github.com/user-attachments/assets/42c74539-70ea-429c-8f51-dc4a669c3a09)
+![image](https://github.com/user-attachments/assets/b7016b7c-5780-49b5-bb9d-956b1152e2c4)
+
+TEXT DOCUMENT: 22it042
+![image](https://github.com/user-attachments/assets/767ab0d4-a920-4594-af40-c1c6197b875b)
+
+GIT ADD
+![image](https://github.com/user-attachments/assets/2b6ab376-3ec8-49bb-97d7-c0e189cca205)
+
+
 
 
 
