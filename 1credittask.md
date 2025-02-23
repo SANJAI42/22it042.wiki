@@ -52,6 +52,10 @@ FINAL BRANCH NAME
 GIT PUSH
 ![image](https://github.com/user-attachments/assets/12b125fa-ca8a-429c-b4f2-01cd05b37bc6)
 
+ADDED TEXT FILE
+![image](https://github.com/user-attachments/assets/d959e29a-a58c-42a9-b8da-f0d7968808d2)
+
+
 
 
 
