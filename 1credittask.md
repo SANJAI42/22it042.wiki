@@ -37,6 +37,19 @@ GIT COMMIT
 GIT LOG
 ![image](https://github.com/user-attachments/assets/58718476-ad83-4fcc-ac47-20900fee1444)
 
+GIT REMOTE
+![image](https://github.com/user-attachments/assets/06825c78-8674-41bb-aae7-7917c58e57e6)
+
+GIT BRANCH
+![image](https://github.com/user-attachments/assets/cbd36975-94a2-4943-9298-78d811ce9698)
+
+GIT BRANCH RENAME
+![image](https://github.com/user-attachments/assets/e06fefb7-0415-4258-9fc0-51c3141b7d60)
+
+FINAL BRANCH NAME
+![image](https://github.com/user-attachments/assets/8d86b045-962f-46be-8fac-acf047e4ac80)
+
+
 
 
 
