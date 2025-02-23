@@ -34,6 +34,10 @@ BEFORE GIT COMMIT
 GIT COMMIT
 ![image](https://github.com/user-attachments/assets/71663ec9-4a4d-4a7c-af9d-675baa07b693)
 
+GIT LOG
+![image](https://github.com/user-attachments/assets/58718476-ad83-4fcc-ac47-20900fee1444)
+
+
 
 
 
