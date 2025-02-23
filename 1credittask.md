@@ -1,0 +1,3 @@
+1)Git installation
+![image](https://github.com/user-attachments/assets/8bd79e79-6c2f-4bb1-89ac-ff6ef1158ab4)
+
