@@ -16,6 +16,16 @@ TEXT DOCUMENT: 22it042
 ![image](https://github.com/user-attachments/assets/767ab0d4-a920-4594-af40-c1c6197b875b)
 
 GIT ADD
+![image](https://github.com/user-attachments/assets/b4359cad-44a8-48cc-8f51-f185e4e92da5)
+
+BEFORE GIT COMMIT
+![image](https://github.com/user-attachments/assets/7fc235a6-4ee6-4a4b-b90d-b3a971129e86)
+
+GIT COMMIT
+![image](https://github.com/user-attachments/assets/892286b2-fc13-40a6-aee2-15bf18755ed6)
+
+
+
 ![image](https://github.com/user-attachments/assets/2b6ab376-3ec8-49bb-97d7-c0e189cca205)
 
 BEFORE GIT COMMIT
