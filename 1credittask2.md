@@ -10,3 +10,7 @@ DOCKER PULL
 DOCKER PULL HELLO-WORLD
 ![image](https://github.com/user-attachments/assets/5319cf00-2873-4c4d-9757-1fa25d9bcdcc)
 
+DOCKER RMI(REMOVE IMAGES)
+![image](https://github.com/user-attachments/assets/219055c6-1a18-42c2-9753-f0261bb0403b)
+
+
