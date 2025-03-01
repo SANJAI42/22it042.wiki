@@ -6,3 +6,7 @@ DOCKER IMAGES
 
 DOCKER PULL
 ![image](https://github.com/user-attachments/assets/ba2ec295-71ee-430c-8ef9-68bf6c40eb97)
+
+DOCKER PULL HELLO-WORLD
+![image](https://github.com/user-attachments/assets/5319cf00-2873-4c4d-9757-1fa25d9bcdcc)
+
