@@ -1,0 +1,8 @@
+DOCKER VERSION
+![image](https://github.com/user-attachments/assets/3601c528-8717-4826-bbc3-f661ad21bac7)
+
+DOCKER IMAGES
+![image](https://github.com/user-attachments/assets/4fd37d13-31ea-4d03-b4d7-f6683deb639e)
+
+DOCKER PULL
+![image](https://github.com/user-attachments/assets/ba2ec295-71ee-430c-8ef9-68bf6c40eb97)
