@@ -16,5 +16,13 @@ DOCKER RMI(REMOVE IMAGES)
 DOCKER RUN
 ![image](https://github.com/user-attachments/assets/6c8eb78d-6978-4459-887f-8556a7ce4b8f)
 
+DOCKER CONTAINER LS
+![image](https://github.com/user-attachments/assets/135ac59d-4c2f-486d-802d-88386ac344b2)
+
+DOCKER PS -a
+![image](https://github.com/user-attachments/assets/5fa9ceb8-2bbc-4712-bd95-e9b84551d7b7)
+
+
+
 
 
