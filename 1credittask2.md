@@ -22,6 +22,10 @@ DOCKER CONTAINER LS
 DOCKER PS -a
 ![image](https://github.com/user-attachments/assets/5fa9ceb8-2bbc-4712-bd95-e9b84551d7b7)
 
+DOCKER RM(CONTAINER ID)
+![image](https://github.com/user-attachments/assets/9e14b49e-1125-41c8-a3c5-68c266776957)
+
+
 
 
 
