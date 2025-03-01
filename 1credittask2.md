@@ -13,4 +13,8 @@ DOCKER PULL HELLO-WORLD
 DOCKER RMI(REMOVE IMAGES)
 ![image](https://github.com/user-attachments/assets/219055c6-1a18-42c2-9753-f0261bb0403b)
 
+DOCKER RUN
+![image](https://github.com/user-attachments/assets/6c8eb78d-6978-4459-887f-8556a7ce4b8f)
+
+
 
