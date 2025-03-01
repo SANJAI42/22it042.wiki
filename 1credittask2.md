@@ -32,6 +32,13 @@ DOCKER IMAGE LS
 ![image](https://github.com/user-attachments/assets/cbe88ce9-9f42-4d1e-b3b3-8d0735d4e465)
 
 DOCKER RUN (IMAGENAME)
+![image](https://github.com/user-attachments/assets/9b2615ad-2743-403e-8358-12396ace0c0f)
+
+DOCKER RUN -d (IMAGENAME)
+![image](https://github.com/user-attachments/assets/ad0c0dcc-ab1b-46bc-82d3-a3d3bebe3fcf)
+
+DOCKER PS
+![image](https://github.com/user-attachments/assets/f2a28aa6-0294-485b-a5ac-a9b2e42f3b6f)
 
 
 
