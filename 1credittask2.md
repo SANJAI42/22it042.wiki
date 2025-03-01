@@ -40,6 +40,16 @@ DOCKER RUN -d (IMAGENAME)
 DOCKER PS
 ![image](https://github.com/user-attachments/assets/f2a28aa6-0294-485b-a5ac-a9b2e42f3b6f)
 
+Docker run -d -p 80:80  docker/getting-started(Default port 80)
+-p host_port:container_port
+-p 35:80(changing the port)
+Docker run -d -p 35:80  docker/getting-started
+open in browser using the localost:35
+![image](https://github.com/user-attachments/assets/4d5b367d-94a2-47ec-a5c7-2b350bfbbc7a)
+![image](https://github.com/user-attachments/assets/855d3bb3-7fdc-4a4b-9b52-384ac196121e)
+
+
+
 
 
 
