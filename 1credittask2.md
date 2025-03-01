@@ -48,12 +48,9 @@ open in browser using the localost:35
 ![image](https://github.com/user-attachments/assets/4d5b367d-94a2-47ec-a5c7-2b350bfbbc7a)
 ![image](https://github.com/user-attachments/assets/855d3bb3-7fdc-4a4b-9b52-384ac196121e)
 
-DOCKER LOGIN
-![image](https://github.com/user-attachments/assets/90bb60ec-b568-4342-bc25-02da8e1bffeb)
-
-DOCKER LOGOUT
-![image](https://github.com/user-attachments/assets/3d1a0ebc-52e0-40f9-b6a9-cb36ab36dbc9)
-
+HELLO WORLD
+![image](https://github.com/user-attachments/assets/f99bd4b4-a91b-441e-90d8-8bd9630e3c6a)
+![image](https://github.com/user-attachments/assets/50b74b4f-a18e-48cd-b3c2-fa9fcb1b6878)
 
 
 
