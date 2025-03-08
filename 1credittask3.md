@@ -7,4 +7,6 @@ CREATION OF ML-MODEL.PY
 CREATION OF DOCKERFILE
 ![image](https://github.com/user-attachments/assets/838540f6-b915-41d6-9c02-a8f5721a0ac9)
 
+HELLOWORLD.YML
+![image](https://github.com/user-attachments/assets/5d10dc4d-7db6-4e62-8e04-47b9c2507491)
 
