@@ -10,3 +10,5 @@ CREATION OF DOCKERFILE
 HELLOWORLD.YML
 ![image](https://github.com/user-attachments/assets/5d10dc4d-7db6-4e62-8e04-47b9c2507491)
 
+PIPELINE.YML
+![image](https://github.com/user-attachments/assets/992ac819-94f1-485e-98a4-e91ee3bf4771)
